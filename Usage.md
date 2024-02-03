@@ -27,3 +27,7 @@ RegisterHook("/Game/Pal/Blueprint/Weapon/Other/NewPalSphere/BP_PalSphere_Body.BP
     end)
 end)
 ```
+
+# Blueprint Side
+In your Blueprint you only need to create a Custom Event that will then be called by the Hooks above
+![image](https://github.com/Khejanin/PalHooks/assets/29387423/f8ee9247-52a0-4cd8-9bb5-5187b7bb408f)
